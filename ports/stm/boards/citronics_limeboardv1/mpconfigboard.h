@@ -1,6 +1,8 @@
 // From circuitpython templates
 #pragma once
 
+// In MCU REPL, import os, sys; os.uname().machine => MICROPY_HW_BOARD_NAME with MICROPY_HW_MCU_NAME
+// "Citronics Limeboard with STM32F401xE"
 #define MICROPY_HW_BOARD_NAME       "Citronics Limeboard"
 #define MICROPY_HW_MCU_NAME         "STM32F401xE"
 
